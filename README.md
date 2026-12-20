@@ -1,3 +1,26 @@
+> ## About this fork: Damir Art ([@Dart6y](https://github.com/Dart6y))
+>
+> This is my copy of the team's UNFLAT project. At the hackathon (28 Nov 2026) I wrote about half the code: the FFmpeg renderer with automated QC, the creative studio and video editor, the backend API, and AI Expand / Intelligent Stabilise. Over the next 10 days I kept building on my own: **290+ commits, about 90% of the source code on this branch, 142 test files and 1,174 passing tests.**
+>
+> **How it was built:** I designed the system and directed several AI coding agents (Claude Code, Codex, ChatGPT), each working on its own branch. Every change had to pass verification gates (test suites, evidence records and checkpoint reviews) before it was merged.
+>
+> **Branches, grouped by phase**
+>
+> | Phase | Branches | What happened |
+> |---|---|---|
+> | Hackathon | `hackathon/*` | Renderer, studio frontend, backend API, reframe and stabilise |
+> | Audit | `audit/01–05` | Audited the competition videos and set a quality baseline |
+> | UNFLAT 2.0 | `v2/*` | Deadlines, spending control, quality gates, backend security, vision-model evaluation |
+> | Prompt engine | `hape/*` | Brief-grounded prompt engine, artistic review, camera language |
+> | Hardening | `hardening/*` | Cost and retry limits, admission control, quality bug fixes |
+> | Film craft | `craft/*` | Visual rhythm, in-scene typography, action timing, OCR text checks |
+> | Resilience | `resilience/*`, `live/*` | Crash recovery without paying twice, a live Louis Vuitton brief |
+> | Final line | `single-pass/*`, `security/*`, `release/*` | Single-pass production, TLS and auth hardening, merged release |
+>
+> **`release/latest`** (this branch) has everything. The original hackathon submission is on `main`.
+
+---
+
 # UNFLAT — create once, edit without starting over
 
 **UNFLAT is our product. AI Slon is the team building it.**
